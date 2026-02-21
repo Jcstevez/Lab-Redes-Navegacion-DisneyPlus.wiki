@@ -1,14 +1,14 @@
 # Tipos de Red
 
-En la solución implementada se identifican los siguientes tipos de redes:
+En la solución implementamos se pueden identificar los siguientes tipos de redes:
 
 ## LAN (Local Area Network)
 
-Red local doméstica que interconecta dispositivos dentro del hogar utilizando el rango privado 192.168.0.0/24.
+Conexión local que vincula aparatos dentro de la casa mediante el rango privado 192.168.0.0/24.
 
 ## WLAN (Wireless LAN)
 
-Segmento inalámbrico de la LAN que permite la conexión de dispositivos móviles a través de un Access Point.
+Parte inalámbrica de la LAN que facilita la conexión de dispositivos móviles a través de un Access Point.
 
 ## WAN (Wide Area Network)
 
