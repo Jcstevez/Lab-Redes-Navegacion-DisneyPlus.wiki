@@ -1,0 +1,1 @@
+La propuesta realizada en Cisco Packet Tracer incluye los siguientes aparatos y elementos de la red:
