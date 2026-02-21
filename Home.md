@@ -41,6 +41,6 @@ Herramienta de simulación: Cisco Packet Tracer
 - Arquitectura y Servicios  
 - Modelos y Protocolos  
 - Evaluación de la Comunicación  
-- Uso de Inteligencia Artificial  
+- Desafíos Encontrados  
 - Conclusiones  
-- Referencias
+- Referencias y Uso de Inteligencia Artificial 
