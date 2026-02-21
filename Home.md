@@ -43,4 +43,5 @@ Herramienta de simulación: Cisco Packet Tracer
 - Evaluación de la Comunicación  
 - Desafíos Encontrados  
 - Conclusiones  
-- Referencias y Uso de Inteligencia Artificial 
+- Referencias 
+- Uso de Inteligencia Artificial 
