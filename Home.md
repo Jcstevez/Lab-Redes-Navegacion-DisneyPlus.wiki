@@ -1,9 +1,9 @@
 # Resolviendo el desafío de la navegación por la red
 
 ## Descripción general
-En este laboratorio se diseña e implementa una solución de red doméstica que permite a Pepito Perez y los miembros de su familia acceder al sitio web "disneyplus.com" desde su hogar, utilizando dispositivos cableados e inalámbricos.
+En este laboratorio se crea y pone en práctica una solución de red doméstica que facilita a Pepito Perez y a los integrantes de su familia ingresar al sitio web "disneyplus.com" desde su hogar, usando dispositivos tanto por cable como inalámbricos.
 
-La solución fue desarrollada utilizando Cisco Packet Tracer, integrando una red LAN/WLAN, una simulación de Internet mediante el objeto Cloud-PT y un centro de datos remoto que representa los servicios de Disney+.
+La solución fue creada con Cisco Packet Tracer, combinando una red LAN/WLAN, una simulación de Internet a través del objeto Cloud-PT y un centro de datos a distancia que representa los servicios de Disney+.
 
 ---
 
